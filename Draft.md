@@ -8,6 +8,7 @@ Following the "least-priviledge" principle, this judge backend does NOT require 
 
 # To deploy
 
+0. Install dependencies: `pip install -r requirements.py`.
 1. Compile and link a [customized nsjail](https://github.com/NeoHOJ/nsjail) `/nsjail` to the project directory.
 2. Set up a `/testdata` folder to hold the test folder.
 3. Set up a database. Configure the database connection in `hoj_judge/settings.py`. Currently (and probably in a foreseeable future) it is MySQL.
