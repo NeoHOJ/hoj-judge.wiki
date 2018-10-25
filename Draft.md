@@ -1,6 +1,6 @@
 # Settings
 
-Following the "least-priviledge" principle, this judge backend does NOT require root privilege. However, some administrative tasks are required for the user to run the judge (default to "nobody"/"nogroup"). Assuming you are using a typical GNU/Linux OS (apologize for being too ambiguous). You only need to configure once.
+Following the principle of least privilege, this judge backend does NOT require root privilege. However, some administrative tasks are required for the user to run the judge (default to "nobody"/"nogroup"). Assuming you are using a typical GNU/Linux OS (apologize for being too ambiguous). You only need to configure them once.
 
 * **Set resource limit for real-time (static) priority**
 * **Set up passwordless usage of `sudo`**
