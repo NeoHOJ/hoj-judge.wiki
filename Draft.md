@@ -1,10 +1,23 @@
 # Settings
 
-Following the principle of least privilege, this judge backend does NOT require root privilege. However, some administrative tasks are required for the user to run the judge (default to "nobody"/"nogroup"). Assuming you are using a typical GNU/Linux OS (apologize for being too ambiguous). You only need to configure them once.
+Following the principle of least privilege, this judge backend does NOT require root privilege. However, some privileged operations are required for the user to run the judge (default to "nobody", whose default group is "nogroup") but we do not directly grant root permission to it, while it is tempting.
+
+Assuming you are using a typical GNU/Linux OS (apologize for being too ambiguous). You only need to configure them once.
 
 * **Set resource limit for real-time (static) priority**
+  Add a line to the end of `/etc/security/limits.conf`.
+
+  ```
+  nobody hard rtprio 99
+  ```
+
+  https://serverfault.com/questions/487602/linux-etc-security-limits-conf-explanation
+
 * **Set up passwordless usage of `sudo`**
-* **Give permission to override "close from" settings of `sudo`**
+* **Give permission to override "close from" settings of `sudo`** \
+  Assume you are `hojuser`. You want to call `nobody` to run the task, add the following lines to `/etc/sudoers`:
+  hojuser ALL=(nobody) NOPASSWD: ALL
+  Defaults:hojuser closefrom_override
 
 # To deploy
 
