@@ -4,7 +4,7 @@ Following the principle of least privilege, this judge backend does NOT require 
 
 Assuming you are using a typical GNU/Linux OS (apologize for being too ambiguous). You only need to configure them once.
 
-* **Set resource limit for real-time (static) priority**
+* **Set resource limit for real-time (static) priority** \
   Add a line to the end of `/etc/security/limits.conf`.
 
   ```
@@ -15,9 +15,12 @@ Assuming you are using a typical GNU/Linux OS (apologize for being too ambiguous
 
 * **Set up passwordless usage of `sudo`**
 * **Give permission to override "close from" settings of `sudo`** \
-  Assume you are `hojuser`. You want to call `nobody` to run the task, add the following lines to `/etc/sudoers`:
+  Assume you are `hojuser`. You want to call `nobody` to run the task, **append** the following lines to `/etc/sudoers`:
+
+  ```
   hojuser ALL=(nobody) NOPASSWD: ALL
   Defaults:hojuser closefrom_override
+  ```
 
 # To deploy
 
