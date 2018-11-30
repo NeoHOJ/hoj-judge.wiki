@@ -15,7 +15,7 @@ Assuming you are using a typical GNU/Linux OS (apologize for being too ambiguous
 
 * **Set up passwordless usage of `sudo`**
 * **Give permission to override "close from" settings of `sudo`** \
-  Assume you are `hojuser`. You want to call `nobody` to run the task, **append** the following lines to `/etc/sudoers`:
+  Assume you are `hojuser`, and you want to call `nobody` to run the task. **Append** the following lines to `/etc/sudoers`:
 
   ```
   hojuser ALL=(nobody) NOPASSWD: ALL
