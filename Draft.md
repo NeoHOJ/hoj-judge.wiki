@@ -13,13 +13,15 @@ Assuming you are using a typical GNU/Linux OS (apologize for being too ambiguous
 
   https://serverfault.com/questions/487602/linux-etc-security-limits-conf-explanation
 
-* **Set up passwordless usage of `sudo`**
-* **Give permission to override "close from" settings of `sudo`** \
-  Assume you are `hojuser`, and you want to call `nobody` to run the task. **Append** the following lines to `/etc/sudoers`:
+* **Permit some usage of `sudo`**
+  * **Set up passwordless usage**
+  * **Give permission to override "close from" settings**
+
+  Assume you are `hojuser`, and you want to call `nobody` to run the task. **Append** the following lines to `/etc/sudoers` (As a good practice, use `visudo` to do this job):
 
   ```
   hojuser ALL=(nobody) NOPASSWD: ALL
-  Defaults:hojuser closefrom_override
+  Defaults:hojuser closefrom_override 
   ```
 
 # To deploy
