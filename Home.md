@@ -10,6 +10,8 @@ Introducing the specialized `nsjail` for this judge and how to set it up.
 
 # Usage of this package
 
+This package is developed in Python 3.6. Should work well on Linux-like systems with Python 3.6+.
+
 ```bash
 cp config/config.toml{.example,}
 # ... configure DB settings ...
