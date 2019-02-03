@@ -26,10 +26,12 @@ Assuming you are using a typical GNU/Linux OS (apologize for being too ambiguous
 
 # To deploy
 
-0. Install dependencies: `pip install -r requirements.py`, and `apt install cgroup-tools protobuf-compiler`. Please run `protoc --version` to ensure that protobuf compiler is at least 3.6.0.
+0. Install dependencies: `pip install -r requirements.py`, and `apt install cgroup-tools protobuf-compiler`. Please run `protoc --version` to ensure that protobuf compiler is at least 3.6.0 ([why?](https://stackoverflow.com/questions/52785729/protoc-with-grpc-python-plugin-google-protobuf-any-proto-file-not-found/53789204#53789204)).
 1. Compile and link a [customized nsjail](https://github.com/NeoHOJ/nsjail) `/nsjail` to the project directory.
 2. Set up a `/testdata` folder to hold the test folder.
 3. Set up a database. Configure the database connection in `config/config.toml`. Currently (and probably in a foreseeable future) it is MySQL.
+4. Run `scripts/gen-proto.sh` to generate sources for protobuf.
+5. Every time you are about to run the judge, set up the environment via `./judge-init.sh` (sill draft).
 
 ## Test
 
