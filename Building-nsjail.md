@@ -5,6 +5,8 @@ This page describes how to build nsjail in Ubuntu 18.04 LTS.
 
 That's it.
 
+(Surprise! You can read [the Dockerfile](https://github.com/NeoHOJ/nsjail/blob/hoj/dev/Dockerfile).)
+
 To test, you can try to run the following command:
 
 `./nsjail -Mo -R /bin -R /lib -R /lib64 -- /bin/cat`
