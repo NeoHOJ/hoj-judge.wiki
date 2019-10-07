@@ -1,6 +1,6 @@
 This page describes how to build nsjail in Ubuntu 18.04 LTS.
 
-* Install dependencies: `sudo apt install flex bison libprotobuf-dev protobuf-compiler`.
+* Install dependencies: `sudo apt install flex bison libprotobuf-dev libnl-route-3-dev protobuf-compiler`.
 * `make`
 
 That's it.
